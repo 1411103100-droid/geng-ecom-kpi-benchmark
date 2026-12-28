@@ -2,15 +2,18 @@
 name: 耿志勇电商五岗绩效与客服口径定标
 slug: geng-ecom-kpi-benchmark
 displayName: 耿志勇电商五岗绩效与客服口径定标
-version: 1.0.0
+version: 1.0.1
 summary: 电商团队五岗职责、第一KPI、权限边界与一票否决红线设计，含运营转化率与客服咨询转化率双分母口径和客服三段归因。
 description: >-
   电商岗位职责怎么写、运营绩效怎么定、平台组长和一线运营怎么分工、客服绩效怎么定标、咨询转化率和运营转化率区别、客服销售额怎么归因、美工KPI怎么定、一票否决红线、三层权责不重叠、绩效考核表怎么设计。用户说「岗位职责」「五岗分工」「绩效表」「客服转化率定标」「客服归因」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 岗位职责, 绩效考核, 客服管理, 团队管理]
+
 license: MIT
+tags: [电商运营, 电商, 岗位职责, 绩效考核, 客服管理, KPI, 客服转化率, 团队管理, 五岗分工, 绩效定标, ecommerce KPI]
 category: business-ops
+subCategories: [biz-ecommerce, biz-user-ops, biz-sop]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/9e2a00f1fb4b411ca818e28da983401d.png
 ---
 
 ## 一、什么时候自动调用
